@@ -1,1 +1,1 @@
-uhhh (i am become death. The destroyer of worlds!)
+uhhh (i am become gluttony. The destroyer of waffles!)
